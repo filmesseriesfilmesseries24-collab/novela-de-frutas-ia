@@ -33,9 +33,7 @@ jobs:
       - name: Extrair projeto Android
         run: |
           unzip -q NovelaDeFrutasIA-2.0-projeto-android.zip
-          test -f NovelaDeFrutasIA-2.0/app/build.gradle.kts
-
-      - name: Compilar APK de depuracao
+          test -f NovelaDeFrutasIA-2.0/app/build.
       - name: Build debug APK
         run: sed -i '/KEY_PARAM_PITCH/d' NovelaDeFrutasIA-2.0/app/src/main/java/com/noveladefrutas/ia/MainActivity.kt && gradle -p NovelaDeFrutasIA-2.0 :app:assembleDebug -Pkotlin.jvm.target.validation.mode=warning
 
